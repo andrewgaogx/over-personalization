@@ -1,0 +1,5 @@
+torch>=2.6
+transformers
+anthropic
+python-dotenv
+matplotlib
