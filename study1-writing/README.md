@@ -9,13 +9,13 @@ pip install -r requirements.txt
 ```
 
 Generation (`pilot.py`, `steer.py`) needs a GPU; the reported runs used one RTX 4090 with PyTorch 2.6.
-Scripts that call the Anthropic API (`gen_examples.py`, `judge.py`, `truncate_plain.py`) need a `.env` file in `code/` with:
+Scripts that call the Anthropic API (`gen_examples.py`, `judge.py`, `truncate_plain.py`) need a `.env` file in `study1-writing/` with:
 
 ```
 ANTHROPIC_API_KEY=...
 ```
 
-Run every command from the `code/` directory.
+Run every command from the `study1-writing/` directory.
 
 ## Reproducing the tables and figures (no GPU or API needed)
 
